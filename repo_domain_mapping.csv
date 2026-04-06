@@ -1,69 +1,69 @@
 repo_name,domain
 aatm-nirbhar-build,System Engineering
 aatm-nirbhar-ui,System Engineering
-abacus,System Engineering
-abacus-java-sdk,System Engineering
-ace-agent-eval,System Engineering
-actionservice,Unknown
-active-tag-manager,Marketplace Fulfillment Platform
-address-recommendations,Marketplace Fulfillment Platform
-ads-event-data-consumer,Food Business Line
-ads-ingestion-data-consumer,Food Business Line
-ads-serving-layer,Food Business Line
-ads-sos,Food Business Line
-ads-sos-event-consumer,Food Business Line
-ads-sos-im,Food Business Line
-ads-unified-dashboard,Food Business Line
-agent-foundry-monorepo,System Engineering
-agent-workbench,System Engineering
-agora-marketplace,Unknown
+abacus,Data & Intelligence Platform
+abacus-java-sdk,Data & Intelligence Platform
+ace-agent-eval,Data & Intelligence Platform
+actionservice,Marketplace Fulfillment Platform
+active-tag-manager,Storefront
+address-recommendations,Data & Intelligence Platform
+ads-event-data-consumer,Storefront
+ads-ingestion-data-consumer,Storefront
+ads-serving-layer,Storefront
+ads-sos,Storefront
+ads-sos-event-consumer,Storefront
+ads-sos-im,Instamart
+ads-unified-dashboard,Storefront
+agent-foundry-monorepo,Data & Intelligence Platform
+agent-workbench,Data & Intelligence Platform
+agora-marketplace,Storefront
 ai-pentester,System Engineering
-ai-skills,System Engineering
-alchemist,Marketplace Fulfillment Platform
+ai-skills,Data & Intelligence Platform
+alchemist,Data & Intelligence Platform
 alerting,System Engineering
-alfred,Storefront
-algolia-pipeline,Instamart
+alfred,System Engineering
+algolia-pipeline,Storefront
 alm_rill_jobs,Data & Intelligence Platform
 android-modules,Storefront
 anik,Unknown
-anm-ads-crons,Food Business Line
-anm-ads-platform,Food Business Line
-annapoorna,Food Business Line
-anobis-backend,Data & Intelligence Platform
+anm-ads-crons,Storefront
+anm-ads-platform,Storefront
+annapoorna,Unknown
+anobis-backend,Unknown
 apekshit_samay_seva,Unknown
 api-registry,System Engineering
 apollo-antipatterns,System Engineering
-app-notification-service,Consumer Growth
-appflow-genesys-connector,Consumer Growth
-arachnotron,Marketplace Fulfillment Platform
-artemis,System Engineering
+app-notification-service,System Engineering
+appflow-genesys-connector,System Engineering
+arachnotron,Unknown
+artemis,Marketplace Fulfillment Platform
 assets_aggregator,Unknown
 assignment-fxm,Marketplace Fulfillment Platform
 assignment-services,Marketplace Fulfillment Platform
-assure-checkout-service,Consumer Growth
-assure-credit,Consumer Growth
-assure-discovery-service,Consumer Growth
-assure-front,Consumer Growth
-assure-post-order,Consumer Growth
-assure-post-order-consumer,Consumer Growth
-astro,Marketplace Fulfillment Platform
+assure-checkout-service,Storefront
+assure-credit,Storefront
+assure-discovery-service,Storefront
+assure-front,Storefront
+assure-post-order,Storefront
+assure-post-order-consumer,Storefront
+astro,Unknown
 auto-assign-consumer,Marketplace Fulfillment Platform
 automation-web-ai,System Engineering
-availability-service,Food Business Line
+availability-service,Marketplace Fulfillment Platform
 aws-resource-governance,System Engineering
-azul-optimizer-hub,Unknown
-base-ui-framework,Storefront
+azul-optimizer-hub,System Engineering
+base-ui-framework,System Engineering
 batch-job-commons,System Engineering
 best-practices,System Engineering
-billing-service,Consumer Growth
-blaze-js,Unknown
-bot-lib-go,Unknown
-brahma,Marketplace Fulfillment Platform
-brandverse-microsite,Unknown
+billing-service,Storefront
+blaze-js,System Engineering
+bot-lib-go,System Engineering
+brahma,Unknown
+brandverse-microsite,Storefront
 builders-club-fe,System Engineering
-bulk-upload,Marketplace Fulfillment Platform
-bundles-common,Unknown
-call-flow-diagrams,Unknown
+bulk-upload,System Engineering
+bundles-common,Storefront
+call-flow-diagrams,System Engineering
 cancellation-service,Marketplace Fulfillment Platform
 capacity-go-commons,Marketplace Fulfillment Platform
 capacity-gurobi-tools,Marketplace Fulfillment Platform
@@ -72,13 +72,13 @@ capture-ios-sdk,Storefront
 carousel-service,Storefront
 cart-commons,Storefront
 cart-platform,Storefront
-catalog-2,Food Business Line
-catalog-core,Food Business Line
-catalog-ingestion-service,Food Business Line
-catalog-ingestion-workflow,Food Business Line
-catalog-intelligence,Storefront
-catalog-serve-layer,Instamart
-catalog-service,Food Business Line
+catalog-2,Storefront
+catalog-core,Storefront
+catalog-ingestion-service,Storefront
+catalog-ingestion-workflow,Storefront
+catalog-intelligence,Data & Intelligence Platform
+catalog-serve-layer,Storefront
+catalog-service,Storefront
 cbcc-core,Unknown
 cbcc-lambda,Unknown
 cc-services,Unknown
@@ -86,43 +86,43 @@ cdc,Data & Intelligence Platform
 cdc-admin,Data & Intelligence Platform
 cdc-lambda,Data & Intelligence Platform
 cdc-snowflake-sync,Data & Intelligence Platform
-central-address-service,Marketplace Fulfillment Platform
-cg-analytics-cortex,Consumer Growth
-cg-martech,Consumer Growth
-cg-scripts,Consumer Growth
-changeset-management,Marketplace Fulfillment Platform
-chat-bot-apis,Data & Intelligence Platform
+central-address-service,System Engineering
+cg-analytics-cortex,Data & Intelligence Platform
+cg-martech,Storefront
+cg-scripts,Storefront
+changeset-management,System Engineering
+chat-bot-apis,Storefront
 chat-bot-llm,Data & Intelligence Platform
-chat-engine-service,Marketplace Fulfillment Platform
-chat-middleware,Marketplace Fulfillment Platform
-chat-xdk,Unknown
+chat-engine-service,Storefront
+chat-middleware,Storefront
+chat-xdk,Storefront
 checkout-communication-service,Storefront
 checkout-services-apis,Storefront
 checkout-track-service,Storefront
 checkout-web,Storefront
-chitragupta,Marketplace Fulfillment Platform
-choreographer,Food Business Line
+chitragupta,Data & Intelligence Platform
+choreographer,Marketplace Fulfillment Platform
 chroniq,Unknown
 ci-codebuild-images,System Engineering
 ci-csvanalyzer,System Engineering
 ci-middleware,System Engineering
-circus,Storefront
+circus,Unknown
 citest-base-oms,System Engineering
 citest-de-lifecycle-management,System Engineering
 citest-finance-orchestrator,System Engineering
 citest-projectml-fork,System Engineering
 claude-code-skills,System Engineering
-clm-admin-dashboard,Data & Intelligence Platform
-clm-admin-service,Data & Intelligence Platform
-clm-datatypes,Data & Intelligence Platform
-clm-service,Data & Intelligence Platform
-clm-spark-scala,Data & Intelligence Platform
-clm-stream-attribute,Data & Intelligence Platform
-clm-stream-pipeline,Data & Intelligence Platform
-cloud-menu-client,Food Business Line
-cms-models,Food Business Line
+clm-admin-dashboard,Storefront
+clm-admin-service,Storefront
+clm-datatypes,Storefront
+clm-service,Storefront
+clm-spark-scala,Storefront
+clm-stream-attribute,Storefront
+clm-stream-pipeline,Storefront
+cloud-menu-client,Storefront
+cms-models,Storefront
 cms-sandbox-ui,Storefront
-cms-scripts,Food Business Line
+cms-scripts,Storefront
 coast-cli,System Engineering
 coast-sit,System Engineering
 codeflow-backend,System Engineering
@@ -135,51 +135,51 @@ common-messaging-client-golang,System Engineering
 common-messaging-client-java,System Engineering
 common-production-scripts,System Engineering
 common-scripts,System Engineering
-communication-proxy-service,Consumer Growth
-communication-service,Consumer Growth
-commvault,Storefront
-compass-web-service,Data & Intelligence Platform
-composer,Unknown
-composer-blocks,Unknown
-conan,Storefront
-conaro,Storefront
-conductor,Unknown
+communication-proxy-service,System Engineering
+communication-service,System Engineering
+commvault,System Engineering
+compass-web-service,System Engineering
+composer,Storefront
+composer-blocks,Storefront
+conan,Unknown
+conaro,Unknown
+conductor,System Engineering
 confluent-provisioning,System Engineering
 confluenttopicautomation,System Engineering
-connect-admin-panel,Consumer Growth
-connect-backend-monorepo,Consumer Growth
-connect-frontend-monorepo,Consumer Growth
-consent-management-platform,Dineout
-consent-management-platform-backend,Dineout
-consilium,Food Business Line
+connect-admin-panel,Storefront
+connect-backend-monorepo,Storefront
+connect-frontend-monorepo,Storefront
+consent-management-platform,System Engineering
+consent-management-platform-backend,System Engineering
+consilium,Unknown
 consumer-app-contracts,Storefront
 consumer-rn,Storefront
 consumerapps-test,Storefront
 container-base-images,System Engineering
 content,Storefront
 content-dungeon,Storefront
-context-service,Storefront
+context-service,System Engineering
 copy-rx-address-media-files,Unknown
-core-discounting-service,Food Business Line
-core-pricing-service,Food Business Line
-count-server-v2,Marketplace Fulfillment Platform
+core-discounting-service,Storefront
+core-pricing-service,Storefront
+count-server-v2,Unknown
 cp,Unknown
-crew-ai,Consumer Growth
-crew-copilot,Consumer Growth
-crew-crm,Consumer Growth
-crew-dashboards,Consumer Growth
-crew-discovery,Consumer Growth
-crew-frontend-monorepo,Consumer Growth
-crew-user,Consumer Growth
-crew-vms,Consumer Growth
-crm-item-policy-bulk-upload,Marketplace Fulfillment Platform
-crm-kafka-connect,Marketplace Fulfillment Platform
-crm-nps-reconciler,Marketplace Fulfillment Platform
-crm-ticketing-service,Marketplace Fulfillment Platform
-customer-zone-platform,Unknown
-dal-go-commons,Unknown
+crew-ai,Data & Intelligence Platform
+crew-copilot,Data & Intelligence Platform
+crew-crm,Storefront
+crew-dashboards,Storefront
+crew-discovery,Storefront
+crew-frontend-monorepo,Storefront
+crew-user,Storefront
+crew-vms,Storefront
+crm-item-policy-bulk-upload,Storefront
+crm-kafka-connect,Storefront
+crm-nps-reconciler,Storefront
+crm-ticketing-service,Storefront
+customer-zone-platform,Storefront
+dal-go-commons,Marketplace Fulfillment Platform
 dash-analytics,Instamart
-dash-bot-service,Marketplace Fulfillment Platform
+dash-bot-service,Instamart
 dash-business-metrics-service,Instamart
 dash-data-service,Instamart
 dash-data-source,Instamart
@@ -197,11 +197,12 @@ dash-pickers,Instamart
 dash-postorder-transformer,Instamart
 dash-rack-management,Instamart
 dash-rating-service,Instamart
-dash-serviceability,Marketplace Fulfillment Platform
+dash-serviceability,Instamart
+dash-serviceability-commons,Instamart
 dash-spin-to-sku-event-lambda,Instamart
 dash-timeline-service,Instamart
 dash-web,Instamart
-data-enricher,Marketplace Fulfillment Platform
+data-enricher,Data & Intelligence Platform
 data-knowledge-layer,Data & Intelligence Platform
 data-platform,Data & Intelligence Platform
 data-platform-airflow,Data & Intelligence Platform
@@ -230,7 +231,7 @@ de-supply-optimiser,Marketplace Fulfillment Platform
 de-surge,Marketplace Fulfillment Platform
 de-tier-service,Marketplace Fulfillment Platform
 de-tipping,Marketplace Fulfillment Platform
-deal-business,Dineout
+deal-business,Storefront
 deapp-test,Marketplace Fulfillment Platform
 del-banner-go,Marketplace Fulfillment Platform
 del-cap-trm,Marketplace Fulfillment Platform
@@ -239,41 +240,41 @@ del-svc-trm,Marketplace Fulfillment Platform
 delivery-auto-assign,Marketplace Fulfillment Platform
 delivery-dao-layer,Marketplace Fulfillment Platform
 delivery-dashboard,Marketplace Fulfillment Platform
-delivery-decom,Consumer Growth
+delivery-decom,Marketplace Fulfillment Platform
 delivery-scheduler,Marketplace Fulfillment Platform
 delivery-service,Marketplace Fulfillment Platform
 delivery-serviceability-listing-instrumentation,Marketplace Fulfillment Platform
-demeter,Marketplace Fulfillment Platform
-deso-data-nexus,Product Ops
-deso-events,Product Ops
-deso-notify,Product Ops
-deso-voting,Product Ops
+demeter,Unknown
+deso-data-nexus,Marketplace Fulfillment Platform
+deso-events,Marketplace Fulfillment Platform
+deso-notify,Marketplace Fulfillment Platform
+deso-voting,Marketplace Fulfillment Platform
 dev-assist,System Engineering
 dev-mcp,System Engineering
-deviceid,Unknown
+deviceid,System Engineering
 devops_scripts,System Engineering
 devops-lambdas,System Engineering
-dexp-orchestrator,Unknown
-dexp-platform-query-interface,Unknown
-dexp-rule-engine,Unknown
-digital-menu-dashboard,Dineout
-dineout-ads-dashboard,Dineout
-dineout-bl,Dineout
-dineout-cart,Dineout
-dineout-checkout,Dineout
-dineout-cms-dashboard,Dineout
-dineout-deal-crm,Dineout
-dineout-deal-dashboard,Dineout
-dineout-discovery,Dineout
-dineout-discovery-service,Dineout
-dineout-marketplace,Dineout
-dineout-partner-service,Dineout
-dineout-widget-manager-service,Dineout
-dinersone-proxy,Dineout
-discount-config-dashboard,Food Business Line
-discounting-crud,Food Business Line
+dexp-orchestrator,Data & Intelligence Platform
+dexp-platform-query-interface,Data & Intelligence Platform
+dexp-rule-engine,Data & Intelligence Platform
+digital-menu-dashboard,Storefront
+dineout-ads-dashboard,Storefront
+dineout-bl,Storefront
+dineout-cart,Storefront
+dineout-checkout,Storefront
+dineout-cms-dashboard,Storefront
+dineout-deal-crm,Storefront
+dineout-deal-dashboard,Storefront
+dineout-discovery,Storefront
+dineout-discovery-service,Storefront
+dineout-marketplace,Storefront
+dineout-partner-service,Storefront
+dineout-widget-manager-service,Storefront
+dinersone-proxy,Storefront
+discount-config-dashboard,Storefront
+discounting-crud,Storefront
 distance-service-build-job,Marketplace Fulfillment Platform
-djl-extension,Unknown
+djl-extension,Data & Intelligence Platform
 dlm-bulk-upload,Marketplace Fulfillment Platform
 dlm-lambdas,Marketplace Fulfillment Platform
 dlm-test,Marketplace Fulfillment Platform
@@ -285,9 +286,9 @@ dls-ios,Storefront
 dls-web,Storefront
 dls-web-mxn,Storefront
 dls-web-recipe,Storefront
-dns-orchestrator,Marketplace Fulfillment Platform
-do-reservation,Dineout
-domain,Unknown
+dns-orchestrator,System Engineering
+do-reservation,Storefront
+domain,System Engineering
 dp-admin-tools,Data & Intelligence Platform
 dp-batch-job,Data & Intelligence Platform
 dp-client-go,Data & Intelligence Platform
@@ -317,43 +318,43 @@ dsp-python-serving,Data & Intelligence Platform
 dsp-ui,Data & Intelligence Platform
 dsp-workbench,Data & Intelligence Platform
 dumbledore,Unknown
-duplix,Trust & Safety
+duplix,Unknown
 dxp-scripts,Unknown
 dynamic-widget,Storefront
-dynamix-dw,Unknown
+dynamix-dw,Data & Intelligence Platform
 edith,Unknown
-eirene,Food Business Line
+eirene,Unknown
 eks-logman,System Engineering
 eks-logman-non-prod,System Engineering
 embedding-generation,Data & Intelligence Platform
-entity-service-layer,Storefront
-eotschedular,Marketplace Fulfillment Platform
+entity-service-layer,System Engineering
+eotschedular,Unknown
 eph-haproxy,System Engineering
 ephemeral-env,System Engineering
 esme,Unknown
-event-log-service,Marketplace Fulfillment Platform
-event-sink,Data & Intelligence Platform
-executor,Marketplace Fulfillment Platform
+event-log-service,System Engineering
+event-sink,System Engineering
+executor,System Engineering
 exl-consumer-experience-layer,Storefront
 exl-driver-experience-layer,Marketplace Fulfillment Platform
-exl-restaurant-experience-layer,Food Business Line
-fds-commons,Unknown
-feedback-360,Other
+exl-restaurant-experience-layer,Marketplace Fulfillment Platform
+fds-commons,Marketplace Fulfillment Platform
+feedback-360,Storefront
 felicity,Unknown
 ff-fxm,Marketplace Fulfillment Platform
 ff-reminder,Marketplace Fulfillment Platform
 ff-watchdog,Marketplace Fulfillment Platform
-figma-plugin-be,System Engineering
-figma-plugin-fe,System Engineering
+figma-plugin-be,Storefront
+figma-plugin-fe,Storefront
 finance-calcy-service,Storefront
 finance-cash-dao-layer,Storefront
-finance-cash-dashboard,Food Business Line
+finance-cash-dashboard,Storefront
 finance-cash-schedulers,Storefront
 finance-cash-service,Storefront
 finance-common,Storefront
 finance-contracts,Storefront
 finance-dashboard,Storefront
-finance-de-payout-service,Storefront
+finance-de-payout-service,Marketplace Fulfillment Platform
 finance-erp-service,Storefront
 finance-job,Storefront
 finance-maker-checker-service,Storefront
@@ -366,65 +367,65 @@ finance-scheduler-service,Storefront
 finance-scripts,Storefront
 firis,Unknown
 flo-config-service,Unknown
-flujo_tns_graph_visualizer,Trust & Safety
-flujo-backend,Trust & Safety
+flujo_tns_graph_visualizer,System Engineering
+flujo-backend,System Engineering
 fm-app,Marketplace Fulfillment Platform
 fm-app-gateway,Marketplace Fulfillment Platform
-fondue,Storefront
-food-bl-domain-layer,Storefront
-food-bl-worker,Storefront
+fondue,Unknown
+food-bl-domain-layer,Marketplace Fulfillment Platform
+food-bl-worker,Marketplace Fulfillment Platform
 food-discovery-service,Storefront
 food-pre-delivery-bot,Marketplace Fulfillment Platform
-food-third-party-gateway-service,Food Business Line
-food-tooling,Food Business Line
-forecasting,Unknown
-foundation-gateway,Storefront
-foundation-hackathon,Unknown
-fraud-detection-service,Trust & Safety
-fraud-firewall,Trust & Safety
-fraudnabuse-sos,Trust & Safety
+food-third-party-gateway-service,Marketplace Fulfillment Platform
+food-tooling,Marketplace Fulfillment Platform
+forecasting,Data & Intelligence Platform
+foundation-gateway,System Engineering
+foundation-hackathon,System Engineering
+fraud-detection-service,System Engineering
+fraud-firewall,System Engineering
+fraudnabuse-sos,System Engineering
 frontend-lib,Storefront
 fulfillment-middleware,Marketplace Fulfillment Platform
-gamification-frontend,Consumer Growth
-gamma-seller-management,Unknown
-gandalf,Storefront
-gateguard,Unknown
-geekstats,Unknown
-genc-framework,Unknown
-general-agent-factory,Unknown
+gamification-frontend,Storefront
+gamma-seller-management,Marketplace Fulfillment Platform
+gandalf,Marketplace Fulfillment Platform
+gateguard,System Engineering
+geekstats,System Engineering
+genc-framework,System Engineering
+general-agent-factory,Data & Intelligence Platform
 general-cart,Storefront
 geofence,Marketplace Fulfillment Platform
 geofence-trip-consumer,Marketplace Fulfillment Platform
 geofencing,Marketplace Fulfillment Platform
 geofencing-service,Marketplace Fulfillment Platform
 geojson,Marketplace Fulfillment Platform
-gifting-checkout,Consumer Growth
-git-delete-old,Unknown
+gifting-checkout,Storefront
+git-delete-old,System Engineering
 go-mock-server,System Engineering
-gocommons,Unknown
-grasshopper,Food Business Line
+gocommons,System Engineering
+grasshopper,Unknown
 grill,Unknown
-growth-foundry,Consumer Growth
-growthx-core,Consumer Growth
+growth-foundry,Storefront
+growthx-core,Storefront
 handler-app,Unknown
 haproxy-framework,System Engineering
 haproxy-manualscale,System Engineering
 haproxy-v2,System Engineering
-heimdall-commons,Marketplace Fulfillment Platform
-heimdall-core,Marketplace Fulfillment Platform
-heimdall-data-accumulator,Marketplace Fulfillment Platform
+heimdall-commons,System Engineering
+heimdall-core,System Engineering
+heimdall-data-accumulator,System Engineering
 hello,Unknown
-helpcenter,Marketplace Fulfillment Platform
+helpcenter,Storefront
 her,Unknown
-hiresight,Other
-hivemind,Unknown
-hivemind-frontend,Unknown
-hofund,Marketplace Fulfillment Platform
-hofund-worker,Marketplace Fulfillment Platform
-homebrew-brew,Unknown
-homedir-sid,Unknown
-hulk,Storefront
-hulk-consumer,Storefront
+hiresight,Unknown
+hivemind,System Engineering
+hivemind-frontend,System Engineering
+hofund,Unknown
+hofund-worker,Unknown
+homebrew-brew,System Engineering
+homedir-sid,System Engineering
+hulk,System Engineering
+hulk-consumer,System Engineering
 iaac-eks,System Engineering
 iaac-eks-lazarus-b,System Engineering
 iaac-eks-lazarus-c,System Engineering
@@ -432,7 +433,7 @@ iaac-eks-prod,System Engineering
 iaac-eks-prod-b,System Engineering
 iaac-eks-prod-c,System Engineering
 iaac-eks-sapphire,System Engineering
-identity-validator,Trust & Safety
+identity-validator,System Engineering
 ie-commons,Unknown
 im-ads,Instamart
 im-ads-mcp-server,Instamart
@@ -455,107 +456,108 @@ im-retails-tasks-app-test,Instamart
 im-search-orchestrator,Instamart
 im-suggest-service,Instamart
 infra-scripts,System Engineering
-ingestion-pipeline,Storefront
+ingestion-pipeline,Data & Intelligence Platform
 instamart-post-order,Instamart
 instamart-post-order-consumer,Instamart
 instamart-productid-update-for-ad-campaign-lambda,Instamart
 internal-haproxy,System Engineering
-interocitor,Food Business Line
+interocitor,Unknown
 inventory-location-service,Instamart
 ios-cuisines,Storefront
 iOS-WebSDK,Storefront
-irctc-gateway,Marketplace Fulfillment Platform
-iscan-ocr,Unknown
-IT-IAM-Automation,Other
-item-crud-bl,Instamart
-janus,Marketplace Fulfillment Platform
-just-checkout,Instamart
-just-discovery-service,Instamart
-just-front,Instamart
-just-post-order,Instamart
+irctc-gateway,Unknown
+iscan-ocr,Data & Intelligence Platform
+IT-IAM-Automation,System Engineering
+item-crud-bl,Storefront
+janus,Unknown
+just-checkout,Storefront
+just-discovery-service,Storefront
+just-front,Storefront
+just-post-order,Storefront
 kafka-adaptor,System Engineering
 kafka-client-go,System Engineering
 kafka-client-java,System Engineering
 kafka-migration-scripts,System Engineering
-karmascore,Trust & Safety
-klaxon,Data & Intelligence Platform
-klytics,Unknown
-kms-apis,Unknown
-kms-commons,Unknown
-krakatoa,Storefront
-kryptonite,System Engineering
-l10n,Marketplace Fulfillment Platform
-lassi,Storefront
-lego-ui,Marketplace Fulfillment Platform
-lending-core-service,Consumer Growth
-lending-gateway-service,Consumer Growth
-letterbox,Food Business Line
-litellm,System Engineering
+karmascore,Data & Intelligence Platform
+klaxon,System Engineering
+klytics,Data & Intelligence Platform
+kms-apis,System Engineering
+kms-commons,System Engineering
+krakatoa,Unknown
+kryptonite,Unknown
+l10n,Storefront
+lassi,Unknown
+lego-ui,Storefront
+lending-core-service,Storefront
+lending-gateway-service,Storefront
+letterbox,Unknown
+litellm,Data & Intelligence Platform
 little-finger,Unknown
 llm-composer,Data & Intelligence Platform
 llm-workflows,Data & Intelligence Platform
-locale,Marketplace Fulfillment Platform
+locale,Storefront
 localsearch-kmp,Storefront
-location-udf,Marketplace Fulfillment Platform
+location-udf,Data & Intelligence Platform
 logrctx-unified,System Engineering
-loyalty-worker,Consumer Growth
+loyalty-worker,Storefront
 lp-distance-service,Marketplace Fulfillment Platform
+lp-go-commons,Marketplace Fulfillment Platform
 lucifer,Unknown
-lynk-collection-service,Other
-lynk-daas-platform,Other
-lynk-data-lake,Other
-lynk-driver-app-rn,Other
-lynk-driver-mgmt,Other
-lynk-erp-gateway,Other
-lynk-fulfillment-service,Other
-lynk-gateway,Other
-lynk-item-master-clone,Other
-lynk-jarvis-backend,Other
-lynk-jarvis-frontend,Other
-lynk-jarvis-packing-mobileapp,Other
-lynk-journey-tracker,Other
-lynk-merlin,Other
-lynk-merlin-order-client,Other
-lynk-merlin-order-service,Other
-lynk-merlin-recon-pwa,Other
-lynk-micro-service,Other
-lynk-monitor,Other
-lynk-payment-service,Other
-lynk-pdf,Other
-lynk-pmclient,Other
-lynk-profile-master,Other
-lynk-retailer-app,Other
-lynk-retailer-app-service,Other
-lynk-retailer-orchestrator,Other
-lynk-routing-service,Other
-lynk-rpa-automation,Other
-lynk-salesman-master,Other
-lynk-salesman-pwa,Other
-lynk-sso,Other
-lynk-tezz-pwa,Other
-lynk-tezz-website,Other
-lynk-user-activity-logs,Other
-lynk-website-v3,Other
-lynk-wms-gateway,Other
+lynk-collection-service,Instamart
+lynk-daas-platform,Instamart
+lynk-data-lake,Instamart
+lynk-driver-app-rn,Instamart
+lynk-driver-mgmt,Instamart
+lynk-erp-gateway,Instamart
+lynk-fulfillment-service,Instamart
+lynk-gateway,Instamart
+lynk-item-master-clone,Instamart
+lynk-jarvis-backend,Instamart
+lynk-jarvis-frontend,Instamart
+lynk-jarvis-packing-mobileapp,Instamart
+lynk-journey-tracker,Instamart
+lynk-merlin,Instamart
+lynk-merlin-order-client,Instamart
+lynk-merlin-order-service,Instamart
+lynk-merlin-recon-pwa,Instamart
+lynk-micro-service,Instamart
+lynk-monitor,Instamart
+lynk-payment-service,Instamart
+lynk-pdf,Instamart
+lynk-pmclient,Instamart
+lynk-profile-master,Instamart
+lynk-retailer-app,Instamart
+lynk-retailer-app-service,Instamart
+lynk-retailer-orchestrator,Instamart
+lynk-routing-service,Instamart
+lynk-rpa-automation,Instamart
+lynk-salesman-master,Instamart
+lynk-salesman-pwa,Instamart
+lynk-sso,Instamart
+lynk-tezz-pwa,Instamart
+lynk-tezz-website,Instamart
+lynk-user-activity-logs,Instamart
+lynk-website-v3,Instamart
+lynk-wms-gateway,Instamart
 map-editor,Marketplace Fulfillment Platform
 maps-data-layer,Marketplace Fulfillment Platform
 maps-lambdas,Marketplace Fulfillment Platform
 maps-middleware,Marketplace Fulfillment Platform
-marketing-events-service,Consumer Growth
-marketplace-checkout,Consumer Growth
+marketing-events-service,Storefront
+marketplace-checkout,Storefront
 mcp-use-swiggy,System Engineering
-meepo,Marketplace Fulfillment Platform
-membership-activation-consumer,Consumer Growth
-membership-bl,Consumer Growth
-membership-server,Consumer Growth
-menu-service,Food Business Line
-merch-aws-batch,Unknown
-merch-utilities,Unknown
+meepo,Unknown
+membership-activation-consumer,Storefront
+membership-bl,Storefront
+membership-server,Storefront
+menu-service,Storefront
+merch-aws-batch,Storefront
+merch-utilities,Storefront
 mfp-portal-web,Marketplace Fulfillment Platform
-mim-dashboard,Instamart
-mission-control-retool,Unknown
-mission-control-retool-external,Unknown
-mission-control-tooljet,Unknown
+mim-dashboard,Unknown
+mission-control-retool,System Engineering
+mission-control-retool-external,System Engineering
+mission-control-tooljet,System Engineering
 mobile-toolkit,Storefront
 mock-files,System Engineering
 mock-server-old,System Engineering
@@ -563,62 +565,62 @@ movement-ingestion-gateway,Marketplace Fulfillment Platform
 mqtt-lambda-authorizer-driver-app,Marketplace Fulfillment Platform
 mto_inventory_service,Instamart
 n-eight-n,System Engineering
-narad,Consumer Growth
-nebulaiq-scripts,Unknown
+narad,System Engineering
+nebulaiq-scripts,System Engineering
 ni-resolve-hub,Unknown
 nimbus,Unknown
 node-mock-server,System Engineering
-nomos,Food Business Line
-non-polling-restaurants-lambda,Food Business Line
-notification-platform,Consumer Growth
-nps-reconciler-lambda,Marketplace Fulfillment Platform
-nps-service,Unknown
-ods,Storefront
-offer-builder,Food Business Line
-offer-commons,Food Business Line
-offer-food-business-commons,Food Business Line
-offer-food-business-crud,Food Business Line
-offer-server,Food Business Line
-offer-worker,Food Business Line
-offers-api-java,Food Business Line
-ofo-events,Consumer Growth
-ofo-service,Consumer Growth
+nomos,Unknown
+non-polling-restaurants-lambda,Marketplace Fulfillment Platform
+notification-platform,System Engineering
+nps-reconciler-lambda,Storefront
+nps-service,Storefront
+ods,Data & Intelligence Platform
+offer-builder,Storefront
+offer-commons,Storefront
+offer-food-business-commons,Storefront
+offer-food-business-crud,Storefront
+offer-server,Storefront
+offer-worker,Storefront
+offers-api-java,Storefront
+ofo-events,Marketplace Fulfillment Platform
+ofo-service,Marketplace Fulfillment Platform
 oh-my-test-helper,System Engineering
-oms-sync-service,Storefront
-oneview,Marketplace Fulfillment Platform
+oms-sync-service,Marketplace Fulfillment Platform
+oneview,System Engineering
 open-api-spec,System Engineering
 open-webui,System Engineering
-ops-dashboard,Unknown
+ops-dashboard,System Engineering
 order-audit-service,Marketplace Fulfillment Platform
 order-distribution-service,Marketplace Fulfillment Platform
-order-edit-service,Food Business Line
+order-edit-service,Marketplace Fulfillment Platform
 order-events-handler,Marketplace Fulfillment Platform
-order-platform,Storefront
+order-platform,Marketplace Fulfillment Platform
 order-relayer,Marketplace Fulfillment Platform
 osm_benchmarking,Unknown
-otp-service,Marketplace Fulfillment Platform
+otp-service,System Engineering
 ozone-android-sdk,System Engineering
 ozone-idp,System Engineering
 ozone-scripts,System Engineering
 paas,System Engineering
 paas-utils,System Engineering
-packman-web,Unknown
+packman-web,Instamart
 payment-lambda,Storefront
 payment-sos,Storefront
-payout-comm,Marketplace Fulfillment Platform
+payout-comm,Storefront
 payouts-engine,Storefront
 phoenix,Unknown
 picker-admin-dashboard,Instamart
 picker-api-gateway,Instamart
 picker-assignment,Instamart
-pimcore,Unknown
+pimcore,Storefront
 places-manager,Marketplace Fulfillment Platform
 platform-resources,System Engineering
-plops,Storefront
-plops-frontend,Storefront
-plutus,Food Business Line
-pn-server,Consumer Growth
-pod-executive-app-rn,Unknown
+plops,System Engineering
+plops-frontend,System Engineering
+plutus,Storefront
+pn-server,System Engineering
+pod-executive-app-rn,Instamart
 portal-automation,Storefront
 portal-consumer-management,Storefront
 portal-cross-pollination,Storefront
@@ -643,60 +645,60 @@ pre-made-catalog,Instamart
 pre-made-catalog-batch-jobs,Instamart
 pre-made-catalog-consumer,Instamart
 pre-made-catalog-intelligence,Instamart
-pricing-engine,Instamart
+pricing-engine,Storefront
 pricing-td-cache-service,Storefront
-pricing-worker,Food Business Line
-print-consumers,Unknown
-print-server,Unknown
-product-data-feed,Consumer Growth
-product-service,Unknown
-product-service-stream-lambda,Unknown
-programmatic-nav-service,Instamart
-projectml,Unknown
-projectml-fork,Unknown
+pricing-worker,Storefront
+print-consumers,Instamart
+print-server,Instamart
+product-data-feed,Storefront
+product-service,Storefront
+product-service-stream-lambda,Storefront
+programmatic-nav-service,Storefront
+projectml,Data & Intelligence Platform
+projectml-fork,Data & Intelligence Platform
 prometheus-alerting-rules,System Engineering
 prometheus-alerting-rules-collections-service,System Engineering
 prometheus-alerting-rules-dp,System Engineering
 prometheus-alerting-rules-mumbai,System Engineering
 protofiles,System Engineering
 protorepo,System Engineering
-public-retool-dashboard,Unknown
-pulsar,Food Business Line
-pulsecheck,Unknown
+public-retool-dashboard,System Engineering
+pulsar,System Engineering
+pulsecheck,System Engineering
 quality_gates,System Engineering
 quality-gates-job-prod,System Engineering
-query-understanding-layer,Storefront
+query-understanding-layer,Data & Intelligence Platform
 rain-service,Marketplace Fulfillment Platform
 rasmalai,Unknown
-rate-card-service,Food Business Line
+rate-card-service,Marketplace Fulfillment Platform
 ratings,Storefront
 ratings-aggregation,Storefront
 recon-platform,Storefront
 reconciliation-service,Storefront
-referral-service,Consumer Growth
-regions-client,Marketplace Fulfillment Platform
-regions-crud-service,Marketplace Fulfillment Platform
-regions-geo-service,Marketplace Fulfillment Platform
+referral-service,Storefront
+regions-client,System Engineering
+regions-crud-service,System Engineering
+regions-geo-service,System Engineering
 remote-claude,System Engineering
-resolutions-service,Food Business Line
-restaurant-closure-cancellations,Food Business Line
-restaurant-image-service,Dineout
-restaurant-micro-services,Food Business Line
-restaurant-one-dashboard,Food Business Line
-restaurantoneportal,Food Business Line
-retool-apps,Unknown
-reward-points-tracker,Dineout
-rewards-service,Consumer Growth
+resolutions-service,Storefront
+restaurant-closure-cancellations,Marketplace Fulfillment Platform
+restaurant-image-service,Marketplace Fulfillment Platform
+restaurant-micro-services,Marketplace Fulfillment Platform
+restaurant-one-dashboard,Marketplace Fulfillment Platform
+restaurantoneportal,Marketplace Fulfillment Platform
+retool-apps,System Engineering
+reward-points-tracker,Storefront
+rewards-service,Storefront
 ride-with-us,Marketplace Fulfillment Platform
 rill,Data & Intelligence Platform
 rill-nonsql-collection,Data & Intelligence Platform
 rill-schema,Data & Intelligence Platform
 rill-udf-collection,Data & Intelligence Platform
 rill-ui-v2,Data & Intelligence Platform
-rng-data-governance-checks,Unknown
-rng-rate-limiter,Unknown
-rnr,Storefront
-roadrunner,Unknown
+rng-data-governance-checks,Data & Intelligence Platform
+rng-rate-limiter,System Engineering
+rnr,Unknown
+roadrunner,Marketplace Fulfillment Platform
 rock-api,System Engineering
 rock-api-swagger-model,System Engineering
 rock-autotuner,System Engineering
@@ -704,21 +706,21 @@ rock-helm-charts,System Engineering
 rock-shuttle-demo-app,System Engineering
 rolex,Unknown
 routing-services,Marketplace Fulfillment Platform
-rule-dictionary,Unknown
-rule-engine,Unknown
+rule-dictionary,System Engineering
+rule-engine,System Engineering
 rules-for-ai,System Engineering
-runner-app,Unknown
-s3_static_manager,Unknown
-salesforce-outbound-manager,Unknown
-sample-sqs-consumer,Unknown
-sand-collection-dashboard-service,Storefront
-sand-enrichment,Storefront
-sand-frequency,Storefront
-sand-java-commons,Storefront
-sand-menu-service,Storefront
-sand-scube,Storefront
-sandbox-projects,Unknown
-scenes_dashboard,Product Ops
+runner-app,Marketplace Fulfillment Platform
+s3_static_manager,System Engineering
+salesforce-outbound-manager,Storefront
+sample-sqs-consumer,System Engineering
+sand-collection-dashboard-service,Instamart
+sand-enrichment,Instamart
+sand-frequency,Instamart
+sand-java-commons,Instamart
+sand-menu-service,Instamart
+sand-scube,Instamart
+sandbox-projects,System Engineering
+scenes_dashboard,Storefront
 schedule-databricks-jobs,Data & Intelligence Platform
 scm-access-control,Instamart
 scm-api-gateway,Instamart
@@ -736,7 +738,6 @@ scm-movement-planning,Instamart
 scm-outbound,Instamart
 scm-procurement,Instamart
 scm-procurement-gateway,Instamart
-scm-rack-management,Instamart
 scm-rack-management-consumers,Instamart
 scm-report-ingestion-lambda,Instamart
 scm-reporting-service,Instamart
@@ -746,12 +747,12 @@ scm-supplier-connect,Instamart
 scm-supplier-master,Instamart
 scm-task-manager,Instamart
 scm-ui-apk-trigger-script,Instamart
-scout,Storefront
-scripts,Unknown
+scout,Unknown
+scripts,System Engineering
 seal,Unknown
 search-crons,Storefront
-search-ingestion-pipeline,Storefront
-search-python-scripts,Storefront
+search-ingestion-pipeline,Data & Intelligence Platform
+search-python-scripts,Data & Intelligence Platform
 seceng-cdc-masking,System Engineering
 seceng-databricks-securepipeline,System Engineering
 seceng-dataship,System Engineering
@@ -760,18 +761,18 @@ seceng-static-website,System Engineering
 secretary,Unknown
 security-scripts,System Engineering
 security-services,System Engineering
-segmentation-bot,Unknown
+segmentation-bot,Data & Intelligence Platform
 sentinel,System Engineering
 sentinel-express,System Engineering
-seo-data,Consumer Growth
+seo-data,Storefront
 seo-web,Storefront
 service-footprint,System Engineering
 serviceability_dlm_assignment,Marketplace Fulfillment Platform
 serviceability-cronjob,Marketplace Fulfillment Platform
 serviceability-rain-service,Marketplace Fulfillment Platform
-session-service,Storefront
-shaktimaan,Consumer Growth
-shield,Trust & Safety
+session-service,System Engineering
+shaktimaan,Unknown
+shield,System Engineering
 shuttle,System Engineering
 shuttle_e2e,System Engineering
 shuttle_test_github,System Engineering
@@ -806,94 +807,94 @@ shuttle-sqs-builder,System Engineering
 shuttle-terraform-manager,System Engineering
 shuttle-timeline-registry,System Engineering
 shuttle-utils,System Engineering
-sit-address,Marketplace Fulfillment Platform
-sit-ads,Food Business Line
-sit-ads_sos,Trust & Safety
-sit-assure,Consumer Growth
-sit-assure-scm,Instamart
-sit-chat,Marketplace Fulfillment Platform
-sit-checkout,Storefront
-sit-cms,Storefront
-sit-consumer-management,Storefront
-sit-consumerpayments,Storefront
-sit-cx_experience_layer,Storefront
-sit-dash-liquor,Instamart
-sit-dash-scm,Instamart
-sit-dash-sf,Instamart
-sit-dash-stores,Instamart
-sit-dineout,Dineout
-sit-discounting,Food Business Line
-sit-driver_assignment,Marketplace Fulfillment Platform
-sit-driver_experience,Marketplace Fulfillment Platform
-sit-driver_payout,Marketplace Fulfillment Platform
-sit-driver_supply,Marketplace Fulfillment Platform
-sit-dummy_domain,Unknown
-sit-dynamicmerch,Storefront
-sit-finance,Storefront
-sit-gifting,Consumer Growth
-sit-im-cg,Instamart
-sit-im-checkout,Instamart
-sit-im-discovery,Instamart
-sit-im-pricing,Instamart
-sit-lending,Consumer Growth
-sit-li_integration,Unknown
-sit-membership,Consumer Growth
-sit-merch,Storefront
-sit-ni-catalog,Instamart
-sit-pricing,Food Business Line
-sit-search,Storefront
-sit-service_recovery,Marketplace Fulfillment Platform
-sit-serviceability,Marketplace Fulfillment Platform
-sit-shipment_management,Marketplace Fulfillment Platform
-sit-ugcmerch,Storefront
-sit-vendor,Food Business Line
-sit-zone_management,Marketplace Fulfillment Platform
+sit-address,System Engineering
+sit-ads,System Engineering
+sit-ads_sos,System Engineering
+sit-assure,System Engineering
+sit-assure-scm,System Engineering
+sit-chat,System Engineering
+sit-checkout,System Engineering
+sit-cms,System Engineering
+sit-consumer-management,System Engineering
+sit-consumerpayments,System Engineering
+sit-cx_experience_layer,System Engineering
+sit-dash-liquor,System Engineering
+sit-dash-scm,System Engineering
+sit-dash-sf,System Engineering
+sit-dash-stores,System Engineering
+sit-dineout,System Engineering
+sit-discounting,System Engineering
+sit-driver_assignment,System Engineering
+sit-driver_experience,System Engineering
+sit-driver_payout,System Engineering
+sit-driver_supply,System Engineering
+sit-dummy_domain,System Engineering
+sit-dynamicmerch,System Engineering
+sit-finance,System Engineering
+sit-gifting,System Engineering
+sit-im-cg,System Engineering
+sit-im-checkout,System Engineering
+sit-im-discovery,System Engineering
+sit-im-pricing,System Engineering
+sit-lending,System Engineering
+sit-li_integration,System Engineering
+sit-membership,System Engineering
+sit-merch,System Engineering
+sit-ni-catalog,System Engineering
+sit-pricing,System Engineering
+sit-search,System Engineering
+sit-service_recovery,System Engineering
+sit-serviceability,System Engineering
+sit-shipment_management,System Engineering
+sit-ugcmerch,System Engineering
+sit-vendor,System Engineering
+sit-zone_management,System Engineering
 sku-service,Instamart
 sku-service-stream-lambda,Instamart
 smart-stream-ai,Data & Intelligence Platform
 snacc-service,Storefront
-Snapshot-Comparison,Unknown
-sno,Marketplace Fulfillment Platform
+Snapshot-Comparison,System Engineering
+sno,Unknown
 snowflake-oauth-handler,Data & Intelligence Platform
 snowflake-secure-views,Data & Intelligence Platform
-SOA,Unknown
-sos-cli,Unknown
-sos-serverless,Unknown
-sourcing-service,Marketplace Fulfillment Platform
+SOA,System Engineering
+sos-cli,System Engineering
+sos-serverless,System Engineering
+sourcing-service,Instamart
 sql-anti-patterns-checker,System Engineering
 sr-attributes,Marketplace Fulfillment Platform
-srcc-scripts,Marketplace Fulfillment Platform
+srcc-scripts,System Engineering
 srcc-trm,Marketplace Fulfillment Platform
-state-machine-event-consumer,Instamart
+state-machine-event-consumer,Marketplace Fulfillment Platform
 state-machine-inventory-consumer,Instamart
-statzilla,Marketplace Fulfillment Platform
+statzilla,System Engineering
 stick,Unknown
 stogati,Unknown
 stores-bl-worker,Instamart
-stress-service,Storefront
-super-stream-attribute,Consumer Growth
-surff,Trust & Safety
+stress-service,System Engineering
+super-stream-attribute,Data & Intelligence Platform
+surff,Unknown
 svc-polygon-ingestion-service,Marketplace Fulfillment Platform
-svcgateway,Marketplace Fulfillment Platform
-svcplatform,Marketplace Fulfillment Platform
-svcplatform-commons,Marketplace Fulfillment Platform
-svcplatform-decision,Marketplace Fulfillment Platform
-svcplatform-middleware,Marketplace Fulfillment Platform
-svcplatform-prediction,Marketplace Fulfillment Platform
-svcplatform-stress,Marketplace Fulfillment Platform
+svcgateway,System Engineering
+svcplatform,System Engineering
+svcplatform-commons,System Engineering
+svcplatform-decision,System Engineering
+svcplatform-middleware,System Engineering
+svcplatform-prediction,Data & Intelligence Platform
+svcplatform-stress,System Engineering
 svcplatform-surge-pricing,Marketplace Fulfillment Platform
 SwgyJS,Storefront
-swiggy-ai-skills,System Engineering
+swiggy-ai-skills,Data & Intelligence Platform
 swiggy-android,Storefront
-swiggy-brain,Unknown
-swiggy-cms-services,Food Business Line
+swiggy-brain,Data & Intelligence Platform
+swiggy-cms-services,Storefront
 swiggy-codelabs,System Engineering
-swiggy-cupid,Unknown
-swiggy-dashboards,Unknown
-swiggy-developer-integration,Unknown
-swiggy-direct,Food Business Line
-swiggy-events,Unknown
-swiggy-go-commons,Unknown
+swiggy-cupid,Storefront
+swiggy-dashboards,System Engineering
+swiggy-developer-integration,System Engineering
+swiggy-direct,Storefront
+swiggy-events,System Engineering
+swiggy-go-commons,System Engineering
 swiggy-integration-mock,System Engineering
 swiggy-integration-test,System Engineering
 swiggy-integration-test-service,System Engineering
@@ -901,24 +902,24 @@ swiggy-ios,Storefront
 swiggy-ios-protobuf,Storefront
 swiggy-js-bridge,Storefront
 swiggy-kmm,Storefront
-swiggy-knowledge-layer-pocs,Unknown
-swiggy-listing-service,Instamart
-swiggy-marketing,Consumer Growth
+swiggy-knowledge-layer-pocs,Data & Intelligence Platform
+swiggy-listing-service,Storefront
+swiggy-marketing,Storefront
 swiggy-mcp,System Engineering
 swiggy-nuclei-templates,System Engineering
 swiggy-pay-contracts,Storefront
-swiggy-plus-dashboards-ui,Consumer Growth
-swiggy-restaurant-services,Food Business Line
-swiggy-tags,Unknown
-swiggy-taxonomy-service,Instamart
+swiggy-plus-dashboards-ui,Storefront
+swiggy-restaurant-services,Marketplace Fulfillment Platform
+swiggy-tags,System Engineering
+swiggy-taxonomy-service,Storefront
 swiggy-test-executor,System Engineering
 swiggy-test-framework,System Engineering
 swiggy-tracing,System Engineering
-swiggy-vymo-adapter,Unknown
-swiggykms,Unknown
-swint,Unknown
-taco-invoicing,Storefront
-talent-parse,Other
+swiggy-vymo-adapter,Marketplace Fulfillment Platform
+swiggykms,System Engineering
+swint,System Engineering
+taco-invoicing,Instamart
+talent-parse,Unknown
 telephony-order-service,Marketplace Fulfillment Platform
 telephony-platform,Marketplace Fulfillment Platform
 telephony-service,Marketplace Fulfillment Platform
@@ -935,27 +936,27 @@ terraform-aws-sso,System Engineering
 terraform-aws-vpc,System Engineering
 terraform-confluent,System Engineering
 terraform-databricks,System Engineering
-test-apollo-aps,Unknown
+test-apollo-aps,System Engineering
 texture,Unknown
 tezz-post-order,Instamart
-thanos,Unknown
+thanos,System Engineering
 themis,Unknown
 themis-counsel-proto,Unknown
-third-party-config-dashboard,Unknown
-ticket-inventory-service,Dineout
-ticket-reservation-service,Dineout
-ticket-service,Trust & Safety
-ticketing-ui-widgets,Marketplace Fulfillment Platform
-ticketing-workbench,Marketplace Fulfillment Platform
-tile-38,Unknown
+third-party-config-dashboard,System Engineering
+ticket-inventory-service,Storefront
+ticket-reservation-service,Storefront
+ticket-service,Storefront
+ticketing-ui-widgets,Storefront
+ticketing-workbench,Storefront
+tile-38,Marketplace Fulfillment Platform
 tms-aggregator,Marketplace Fulfillment Platform
 tms-commons,Marketplace Fulfillment Platform
 tms-rearch-consumer,Marketplace Fulfillment Platform
 tms-redis-eviction-sqs,Marketplace Fulfillment Platform
 tms-watchdog,Marketplace Fulfillment Platform
-tns-commons,Trust & Safety
+tns-commons,System Engineering
 track-movement,Marketplace Fulfillment Platform
-traffic-observability-service,Consumer Growth
+traffic-observability-service,System Engineering
 transformer,Unknown
 triage-assist-alerts,System Engineering
 trip-app-gateway,Marketplace Fulfillment Platform
@@ -964,45 +965,45 @@ trip-meta-aggregator,Marketplace Fulfillment Platform
 trip-monitoring,Marketplace Fulfillment Platform
 trm-builder,Marketplace Fulfillment Platform
 ugc-scripts,Storefront
-unboxing-service,Consumer Growth
+unboxing-service,Storefront
 unboxing-web,Storefront
-uoms-consumer,Unknown
-uoms-lambda,Unknown
-user-context-service,Consumer Growth
-user-service,Unknown
-vendor-agents,Food Business Line
-vendor-batch-jobs,Food Business Line
-vendor-config,Food Business Line
-vendor-dashboard,Food Business Line
-vendor-engagement,Food Business Line
-vendor-fe,Food Business Line
-vendor-helpcenter,Food Business Line
-vendor-insights,Food Business Line
-vendor-item-service,Food Business Line
-vendor-order-management,Food Business Line
-vendor-portal,Food Business Line
-vendor-ui-monorepo,Food Business Line
-vendor-user-management-service,Food Business Line
-vendorstresservice,Food Business Line
+uoms-consumer,Marketplace Fulfillment Platform
+uoms-lambda,Marketplace Fulfillment Platform
+user-context-service,System Engineering
+user-service,System Engineering
+vendor-agents,Marketplace Fulfillment Platform
+vendor-batch-jobs,Marketplace Fulfillment Platform
+vendor-config,Marketplace Fulfillment Platform
+vendor-dashboard,Marketplace Fulfillment Platform
+vendor-engagement,Marketplace Fulfillment Platform
+vendor-fe,Marketplace Fulfillment Platform
+vendor-helpcenter,Marketplace Fulfillment Platform
+vendor-insights,Marketplace Fulfillment Platform
+vendor-item-service,Marketplace Fulfillment Platform
+vendor-order-management,Marketplace Fulfillment Platform
+vendor-portal,Marketplace Fulfillment Platform
+vendor-ui-monorepo,Marketplace Fulfillment Platform
+vendor-user-management-service,Marketplace Fulfillment Platform
+vendorstresservice,Marketplace Fulfillment Platform
 veritas-analyser,System Engineering
 veritas-communications,System Engineering
 veritas-github-webhook-lambda,System Engineering
 veritas-metrics,System Engineering
 veritas-test,System Engineering
-vhc-composer,Food Business Line
-vhc-service,Food Business Line
-voyager,Storefront
+vhc-composer,Storefront
+vhc-service,Storefront
+voyager,Unknown
 vvo-placer,Unknown
 wallet-service,Storefront
 widget-manager-service,Storefront
-workflow-manager,Unknown
+workflow-manager,System Engineering
 xp,Data & Intelligence Platform
 xp-go-client,Data & Intelligence Platform
 xp-metrics-jobs,Data & Intelligence Platform
 xp-web-portal,Data & Intelligence Platform
 xp-web-portal-v2,Data & Intelligence Platform
-yack,Data & Intelligence Platform
+yack,Unknown
 yoshi,Unknown
-zapper-admin-web,Unknown
+zapper-admin-web,System Engineering
 zflow-lineage,Data & Intelligence Platform
 zone-entity-service,Marketplace Fulfillment Platform
